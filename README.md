@@ -84,12 +84,21 @@ Exploring real-world datasets through data cleaning, visualization, feature engi
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yhrouk&show_icons=true&theme=transparent&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=yhrouk&layout=compact&theme=transparent&hide_border=true" height="170"/>
+  <a href="https://github.com/yhrouk?tab=followers">
+    <img src="https://img.shields.io/github/followers/yhrouk?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers"/>
+  </a>
+  <a href="https://github.com/yhrouk?tab=repositories">
+    <img src="https://img.shields.io/github/repos/yhrouk?style=for-the-badge&logo=github&label=Public%20Repos" alt="Public repositories"/>
+  </a>
+  <a href="https://github.com/yhrouk">
+    <img src="https://img.shields.io/github/stars/yhrouk?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"/>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yhrouk&theme=transparent&hide_border=true" height="170"/>
+  <a href="https://github.com/yhrouk">
+    <img src="https://img.shields.io/github/last-commit/yhrouk/yhrouk?style=for-the-badge&logo=github&label=Profile%20Updated" alt="Last profile update"/>
+  </a>
 </p>
 
 ---
@@ -98,7 +107,7 @@ Exploring real-world datasets through data cleaning, visualization, feature engi
 
 <p align="left">
   <a href="https://linkedin.com/in/youssefhrouk">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Youssef%20Hrouk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
 
