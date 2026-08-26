@@ -1,118 +1,79 @@
-# Hi 👋, I'm Youssef Hrouk
-
-### AI & Data Science | Machine Learning • Deep Learning • Software Engineering
-
-I'm a **Master's student in AI & Data Science** passionate about building intelligent systems, working with data, and turning machine learning ideas into practical software.
-
-- 🤖 Focused on **Machine Learning, Deep Learning & AI Engineering**
-- 🐍 Working primarily with **Python** for data and ML
-- 🧠 Exploring **Computer Vision, predictive modeling and intelligent systems**
-- 💻 Experienced in **backend and full-stack development**
-- 🌱 Currently learning **advanced Machine Learning, Deep Learning & AI Engineering**
-- 🔭 Building projects that combine **AI, data and software engineering**
-- 💬 Ask me about **Python, Machine Learning, Data Science, React, NestJS & backend development**
-- 📫 Connect with me on [LinkedIn](https://linkedin.com/in/youssefhrouk)
-
----
-
-## 🧠 AI & Machine Learning
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="45" height="45" alt="Scikit-learn"/>
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="45" height="45" alt="PyTorch"/>
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="45" height="45" alt="TensorFlow"/>
-  <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" width="45" height="45" alt="OpenCV"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
-</p>
-
-**Machine Learning:** Supervised Learning • Unsupervised Learning • Regression • Classification • Clustering • Model Evaluation • Cross-Validation
-
-**Deep Learning:** Neural Networks • Computer Vision • PyTorch • TensorFlow
-
-**Data Science:** Data Cleaning • Exploratory Data Analysis • Feature Engineering • Data Visualization • Statistical Analysis
-
----
-
-## 💻 Software Engineering
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="45" height="45" alt="Node.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" width="45" height="45" alt="NestJS"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="45" height="45" alt="React"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="45" height="45" alt="Docker"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="45" height="45" alt="PostgreSQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/>
-</p>
-
-**Languages:** Python • TypeScript • JavaScript • Go • C • SQL
-
-**Backend:** Node.js • NestJS • Express.js • REST APIs
-
-**Frontend:** React • Next.js • HTML • CSS
-
-**Databases:** PostgreSQL • MySQL • MongoDB • Redis • SQLite
-
-**DevOps & Tools:** Docker • AWS • Git • Linux • Postman
-
----
-
-## 🚀 Featured Projects
-
-### 🤖 Machine Learning & AI
-
-Projects focused on predictive modeling, data analysis, machine learning and intelligent systems.
-
-**Technologies:** Python • Pandas • Scikit-learn • PyTorch • TensorFlow
-
-### 🌐 Full-Stack Applications
-
-Building scalable web applications and backend services using modern TypeScript and Node.js technologies.
-
-**Technologies:** TypeScript • Node.js • NestJS • React • PostgreSQL • Docker
-
-### 📊 Data Science Projects
-
-Exploring real-world datasets through data cleaning, visualization, feature engineering, model development and evaluation.
-
-**Technologies:** Python • Pandas • NumPy • Scikit-learn • Seaborn
-
----
-
-## 📈 GitHub Stats
+<h1 align="center">Hi 👋, I'm Youssef Hrouk</h1>
+<h3 align="center">AI & Data Science Engineer | ML • Deep Learning • Full-Stack</h3>
 
 <p align="center">
-  <a href="https://github.com/yhrouk?tab=followers">
-    <img src="https://img.shields.io/github/followers/yhrouk?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers"/>
-  </a>
-  <a href="https://github.com/yhrouk?tab=repositories">
-    <img src="https://img.shields.io/github/repos/yhrouk?style=for-the-badge&logo=github&label=Public%20Repos" alt="Public repositories"/>
-  </a>
-  <a href="https://github.com/yhrouk">
-    <img src="https://img.shields.io/github/stars/yhrouk?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"/>
-  </a>
+  <img src="https://img.shields.io/badge/status-building-000000?style=for-the-badge&labelColor=000000&color=ffffff" alt="status"/>
+  <img src="https://img.shields.io/badge/focus-AI%20%26%20Data%20Science-ffffff?style=for-the-badge&labelColor=000000&color=000000" alt="focus"/>
+</p>
+
+---
+
+## 01. About
+
+Master's student in **AI & Data Science**, turning machine learning ideas into working software.
+
+- 🧠 Building intelligent systems: ML, Deep Learning, Computer Vision
+- 💻 Shipping full-stack products: Node.js, NestJS, React
+- 📫 [LinkedIn](https://linkedin.com/in/youssefhrouk) · 🐙 [GitHub](https://github.com/yhrouk)
+
+---
+
+## 02. Stack
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**AI / ML**
+
+<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-000000?style=flat-square&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--learn-000000?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-000000?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-000000?style=flat-square&logo=opencv&logoColor=white"/>
+
+ML pipelines · Neural Networks · Computer Vision · Feature Engineering · EDA
+
+</td>
+<td valign="top" width="50%">
+
+**Software Engineering**
+
+<img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/NestJS-000000?style=flat-square&logo=nestjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white"/>
+
+REST APIs · Relational & NoSQL DBs · Docker · Git · AWS
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03. Live Feed
+
+```bash
+yhrouk@dev:~$ whoami
+> AI & Data Science engineer, building things that learn.
+
+yhrouk@dev:~$ git log --oneline -3
+> feat: exploring computer vision models
+> feat: shipping full-stack ML tools
+> chore: keep learning, keep shipping
+```
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yhrouk&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=ffffff&icon_color=ffffff&text_color=ffffff" alt="stats" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yhrouk&theme=dark&hide_border=true&background=000000&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakLabel=ffffff" alt="streak" height="165"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/yhrouk">
-    <img src="https://img.shields.io/github/last-commit/yhrouk/yhrouk?style=for-the-badge&logo=github&label=Profile%20Updated" alt="Last profile update"/>
-  </a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yhrouk&theme=github-compact&hide_border=true&bg_color=000000&color=ffffff&line=ffffff&point=ffffff" alt="activity graph"/>
 </p>
 
----
-
-## 🤝 Let's Connect
-
-<p align="left">
-  <a href="https://linkedin.com/in/youssefhrouk">
-    <img src="https://img.shields.io/badge/LinkedIn-Youssef%20Hrouk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>Building with data. Learning with curiosity. Engineering with purpose.</i>
-</p>
+<p align="center"><i>Building with data. Learning with curiosity. Engineering with purpose.</i></p>
