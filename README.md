@@ -72,8 +72,5 @@ yhrouk@dev:~$ git log --oneline -3
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=yhrouk&theme=dark&hide_border=true&background=000000&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakLabel=ffffff" alt="streak" height="165"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yhrouk&theme=github-compact&hide_border=true&bg_color=000000&color=ffffff&line=ffffff&point=ffffff" alt="activity graph"/>
-</p>
 
 <p align="center"><i>Building with data. Learning with curiosity. Engineering with purpose.</i></p>
