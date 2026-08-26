@@ -68,7 +68,7 @@ yhrouk@dev:~$ git log --oneline -3
 ```
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yhrouk&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=ffffff&icon_color=ffffff&text_color=ffffff" alt="stats" height="165"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=yhrouk&show_icons=true&theme=dark&hide_border=true&bg_color=000000&title_color=ffffff&icon_color=ffffff&text_color=ffffff" alt="stats" height="165"/>
   <img src="https://streak-stats.demolab.com/?user=yhrouk&theme=dark&hide_border=true&background=000000&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakLabel=ffffff" alt="streak" height="165"/>
 </p>
 
