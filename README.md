@@ -15,8 +15,6 @@
 
 ## 01. About
 
-<img align="right" src="https://github.com/yhrouk.png" width="155" alt="Youssef Hrouk"/>
-
 Master's student in **AI & Data Science**, turning machine learning ideas into working software.
 
 - 🧠 Machine Learning, Deep Learning & Computer Vision
