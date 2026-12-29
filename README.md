@@ -8,6 +8,9 @@
 
 ---
 
+
+
+
 ## 01. About
 
 Master's student in **AI & Data Science**, turning machine learning ideas into working software.
@@ -17,7 +20,9 @@ Master's student in **AI & Data Science**, turning machine learning ideas into w
 - 📫 [LinkedIn](https://linkedin.com/in/youssefhrouk) · 🐙 [GitHub](https://github.com/yhrouk)
 
 ---
-
+<img align="right" src="./avatar.gif" width="300" 
+     alt="Animated ASCII portrait"/>
+<br clear="both"/>
 ## 02. Stack
 
 <table>
